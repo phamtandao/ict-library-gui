@@ -1,0 +1,9 @@
+{
+  "sql": {
+    "server": "PCBNWSQLP1DE101.AMER.DELL.COM",
+    "database": "STORAGESAFEDB",
+    "username": "safedm_admin",
+    "password": "safedm",
+    "query_file": "searchdatareport.sql"
+  }
+}

@@ -1,0 +1,13 @@
+MPN,Total_Pin,Mandatory_Accessible_Pin,Reverse_1,Reverse_2,Test_A,Test_B,Test_C,Test_D,Test_E,Remark
+AMPHENOL-G855A05110THR,7,,,,SwitchProbe,,,,,
+ATSAMD20J16B-MUT,65,,,,Testjet,Programming,,,,Microchip MCU
+BAT54CW-7-F,3,,,,DiodeTest,,,,,
+BAT54SW-7-F,3,,,,DiodeTest,,,,,
+BELLWETHER-70163-12U5,14,,,,PinProbing,,,,,
+BELLWETHER-70367-12E4,24,,,,SwitchProbe,,,,,
+DMN601DWK-7,6,,,,DiodeTest,LibraryTest,,,,
+NTTFS4C06NTAG,5,,,,DiodeTest,LibraryTest,,,,
+R7FA2E1A92DNB#UA0,65,,,,Testjet,Programming,,,,Renesas MCU
+Si2307CDS-T1-GE3,3,,,,DiodeTest,LibraryTest,,,,
+TCAL6408RSVR,16,,,,LibraryTest,,,,,
+TPS54J060RPGR,14,,,,Powercheck,,,,,V_3P3_S5_FAN

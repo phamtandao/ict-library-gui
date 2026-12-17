@@ -1,0 +1,44 @@
+Exported 12 rows to:
+C:/Users/Dao_PhamTan/OneDrive - Dell Technologies/Devin/Import Database for ICTLibrary\PCBA_ICT_library.csv
+
+TestPlan Format: NEW
+Excel Sheets Processed: Testplan
+
+REFDES Matching Status:
+  Total REFDES in BOM: 352
+  Total REFDES in TestPlan: 313
+  Matched REFDES: 39
+  MPN matching (Unique): 12
+
+  REFDES Filtered: 313
+
+Matching REFDES Filtered (274):
+  - C*: C118, C14, C16, C12, C27, C59, C122, C41, C15, C8, C29, C5, C23, C24, C22, C83, C119, C35, C71, C32, C79, C18, C3, C2, C10, C30, C61, C11, C113, C85, C43, C133, C115, C56, C4, C40, C33, C1, C57, C81, C58, C37, C116, C80, C44, C60, C111, C21, C55, C9, C28, C20, C117, C39, C120, C132, C114, C6, C78, C82, C121, C38, C31, C112, C17, C131, C7, C13, C36, C19, C34
+  - L*: L1, L2
+  - PC*: PC6, PC9, PC42, PC1, PC181, PC14, PC4, PC16, PC26, PC2, PC10, PC8, PC15, PC7, PC25, PC5, PC182, PC3
+  - PL*: PL1, PL3
+  - PR*: PR8, PR1, PR101, PR102, PR267, PR6, PR10, PR4, PR254, PR7, PR3, PR13, PR9, PR12, PR100, PR2, PR5
+  - R*: R42, R196, R43, R40, R65, R26, R64, R17, R23, R253, R610, R11, R131, R7, R27, R104, R197, R813, R56, R115, R61, R38, R31, R722, R214, R67, R719, R811, R815, R713, R19, R45, R63, R814, R132, R97, R161, R49, R60, R123, R721, R818, R8, R51, R96, R215, R113, R816, R145, R53, R112, R18, R47, R70, R29, R110, R111, R146, R712, R73, R150, R152, R147, R1, R714, R195, R44, R68, R21, R198, R116, R33, R80, R25, R55, R35, R37, R133, R812, R127, R711, R75, R13, R30, R48, R100, R105, R148, R710, R819, R93, R59, R218, R94, R5, R119, R39, R54, R149, R717, R109, R22, R144, R160, R24, R10, R102, R41, R6, R12, R62, R99, R213, R79, R200, R72, R69, R78, R77, R106, R108, R162, R715, R58, R36, R2, R74, R120, R95, R9, R107, R28, R71, R199, R46, R141, R117, R4, R66, R216, R817, R101, R103, R16, R20, R139, R810, R98, R296, R57, R76, R151, R142, R3, R720, R121, R52, R716, R32, R163, R15, R14, R50, R718
+
+
+Mismatching REFDES Filtered (39):
+  - FD*: FD1, FD5, FD11, FD10, FD16 ... and 11 more
+  - H*: H10, H6, H5, H8, H12 ... and 8 more
+  - PG*: PG1
+  - SH*: SH2, SH4, SH5, SH1, SH3
+  - Z_*: Z_50_BOT, Z_50_TOP, Z_50_L6, Z_50_L5
+
+
+MPN-REFDES-Sheet-TestStep Details:
+1. AMPHENOL-G855A05110THR - J2 - Testplan - SwitchProbe
+2. ATSAMD20J16B-MUT - U1 - Testplan - Programming, Testjet
+3. BAT54CW-7-F - D1, D2, D3, D4, D5, D6, D7, D8, PD2 - Testplan - DiodeTest
+4. BAT54SW-7-F - PD1 - Testplan - DiodeTest
+5. BELLWETHER-70163-12U5 - J_FAN_1, J_FAN_2, J_FAN_3, J_FAN_4, J_FAN_5 - Testplan - PinProbing
+6. BELLWETHER-70367-12E4 - J_PWR1, J_PWR2 - Testplan - SwitchProbe
+7. DMN601DWK-7 - PQ101, Q1, Q10, Q11, Q12, Q13, Q15, Q3, Q5, Q9, QN141 - Testplan - DiodeTest, LibraryTest
+8. NTTFS4C06NTAG - Q_C1, Q_C2, Q_C3, Q_C4, Q_C5 - Testplan - DiodeTest, LibraryTest
+9. R7FA2E1A92DNB#UA0 - U3 - Testplan - Programming, Testjet
+10. Si2307CDS-T1-GE3 - PQ100 - Testplan - DiodeTest, LibraryTest
+11. TCAL6408RSVR - U181 - Testplan - LibraryTest
+12. TPS54J060RPGR - PU1 - Testplan - Powercheck

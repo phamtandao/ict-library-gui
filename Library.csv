@@ -1,0 +1,101 @@
+MPN,Total_Pin,Mandatory_Accessible_Pin,Reverse_1,Reverse_2,Test_A,Test_B,Test_C,Test_D,Test_E,Remark
+25MHz                                   ,4,,,,FreqCheck,,,,,
+32.768KHz                               ,2,,,,FreqCheck,,,,,
+48MHz                                   ,4,,,,FreqCheck,,,,,
+50MHz                                   ,4,,,,FreqCheck,,,,,50M frequency measurement
+74AHCV17APWJ                            ,14,,,,LibraryTest,,,,,
+74ALVC244PW                             ,20,,,,LibraryTest,,,,,
+74LVC1G126GW                            ,5,"1,2,3,4,5",,,LibraryTest,,,,,3-State Buffer with Output Enable
+9SQ41404NQQI8                           ,100,,,,TestJet,Test Library,,,,
+ACES-52255-0207K-W03                    ,22,,,,Top Probe,,,,,
+ADC081C027CIMKX/NOPB                    ,6,,,,LibraryTest,,,,,
+AMPHENOL-10141022-806E000LF             ,180,,,,SwitchProbe,,,,,
+AMPHENOL-10146119008                    ,105,,,,SwitchProbe,,,,,
+AMPHENOL-10146522-806A000LF             ,180,,,,SwitchProbe,,,,,
+AMPHENOL-10162803-983110LF              ,98,,,,SwitchProbe,,,,,
+AMPHENOL-10178146-301LF                 ,104,,,,SwitchProbe,,,,,
+AMPHENOL-98424-S52-18ALF                ,18,,,,PinProbing,,,,,
+AMPHENOL-DDR514116002CD                 ,290,,,,TestJet,,,,,
+AMPHENOL-DDR514226002CD                 ,290,,,,TestJet,,,,,
+AMPHENOL-G03V21322HR                    ,176,,,,SwitchProbe,,,,,
+AMPHENOL-G03VP1322HR                    ,21,,,,SwitchProbe,,,,,
+AMPHENOL-G64S11323WHR                   ,56,,,,SwitchProbe,,,,,
+AMPHENOL-G800LQ302032TEU                ,6,,,,PinProbing,,,,,
+AMPHENOL-G800LQ305005TEU                ,3,,,,Top Probe,,,,,
+AMPHENOL-G800MR304032HR                 ,4,,,,PinProbing,,,,,
+AMPHENOL-G855A05110THR                  ,7,"1,2,3,4,5",,,Testjet,,,,,https://www.amphenol-cs.com/product/g855a05110thr.html
+AMPHENOL-G886B03012S3HR                 ,3,,,,Top Probe,,,,,
+AMPHENOL-GRPCB021232EU                  ,10,,,,PinProbing,,,,,
+AMPHENOL-GSB31212C0ACHR                 ,13,,,,SwitchProbe,,,,,
+AMPHENOL-ME1016863401311                ,170,,,,SwitchProbe,,,,,
+AT24C02D-SSHM-T                         ,8,,,,LibraryTest,FRU,,,,EEPROM
+ATSAMD20J16B-MUT                        ,65,"22,33,47,54,56,57,58,52,21,34,48",,,Program MCU,Boundary scan,Testjet,,,"22,33,47,54: GND, 56: VDDIN, 57: SWCLK, 58: SWDIO, 52: MCU_Reset, 21,34,48:VDDIO"
+AZIFA182-P001C02CS                      ,6102,,,,TestJet,Switch Probe,Strain Gauge,,,
+B330AF-13                               ,2,,,,DiodeTest,,,,,
+BAT54CW-7-F                             ,3,"A1,A2,C",,,Library Test,,,,,https://www.diodes.com/assets/Datasheets/BAT54W_AW_CW_SW.pdf
+BAT54SW-7-F                             ,3,"A,C,G",,,LibraryTest,,,,,https://www.diodes.com/assets/Datasheets/BAT54W_AW_CW_SW.pdf
+Battery Holder                          ,2,,,,SwitchProbe,,,,,
+BELLWETHER-70094-08B8                   ,8,,,,PinProbing,,,,,
+BELLWETHER-70163-12U5                   ,14,"1,2,3,4,5,6,7,8,9,10,11,12",,,PinProbing,,,,,Connector
+BELLWETHER-70163-12V5                   ,14,,,,SwitchProbe,,,,,
+BELLWETHER-70316-E455                   ,16,,,,SwitchProbe,,,,,
+BELLWETHER-70316-E4C4                   ,16,,,,PinProbing,,,,,
+BELLWETHER-70367-1234                   ,26,,,,SwitchProbe,,,,,
+BELLWETHER-70367-12E4                   ,24,"1,2,3,4,5,6,7,8,9,10,11,12,S1,S2,S3,S4,S5,S6,S7,S8,S9,S10,S11,S12",,,PinProbing,,,,,Connector
+BELLWETHER-70368-1224                   ,24,,,,PinProbing,,,,,
+BELLWETHER-70368-1234                   ,24,,,,PinProbing,,,,,
+BSS138                                  ,3,"G,D,S",,,LibraryTest,,,,,MOS
+BSS84DW-7-F                             ,6,,,,DiodeTest,LibraryTest,,,,
+C&K-TDA04H0SB1R                         ,8,,,,SwitchProbe,,,,,
+CAT24C32WI-GT3                          ,8,,,,Flash Programming,Test Library,,,,FRU
+DIPTRONICS-DHNF-02F-T-V-T/R             ,4,,,,SwitchProbe,,,,,
+DMN601DWK-7                             ,6,"1,2,3,4,5,6",,,LibraryTest,,,,,https://www.diodes.com/datasheet/download/DMN601DWK.pdf
+DMN62D0UDW-7                            ,6,,,,DiodeTest,LibraryTest,,,,
+EEC1727-I/2GW-D0-TR                     ,68,"D5, D6, E1, E2, A7",,,Program MCU,Boundary scan,Testjet,,,"D5: TDI, D6: TDO, E1: JTAG_TCK/SWDCLK, E2: JTAG_TMS/SWDIO, A7: RST"
+HBB1060-L400D-9H                        ,6,,,,Top Probe,,,,,
+INA226AIDGSR                            ,10,"4,5,6,7",,,LibraryTest,,,,,I2C
+IRFH8201TRPbF                           ,5,"G,D,S1,S2,S3",,,LibraryTest,,,,,MOS
+LCMXO3LF-1300C-5BG256C7U                ,256,,,,Boundary Scan,Flash Programming,Strain Gauge,,,Expander CPLD
+LCMXO3LF-4300C-5BG256C7U                ,256,,,,Boundary Scan,Testjet,CPLD,StrainGauge,,
+LED-GREEN                               ,2,,,,DiodeTest,Color Test,Intensity Test,,,
+LFMXO5-25-7BBG400C7U                    ,400,,,,Boundary Scan,Flash Programming,Strain Gauge,,,Main CPLD
+LMV331IDBVR                             ,5,,,,PowerCheck,,,,,
+LTC3260IDE#TRPBF                        ,15,,,,PowerCheck,,,,,V_N5V_S5_FAN
+MOLEX-2080211000                        ,76,,,,TestJet,,,,,
+MP87001GMJTH-Z                          ,41,,,,PowerCheck,,,,,
+MPQ8623GD-C783-Z                        ,14,,,,PowerCheck,,,,,
+MPQ8623GD-CFA2-Z                        ,14,"1,14,2,11,3",,,PowerCheck,,,,,"1 or 14: GND, 2 or 11: Vout, 3: Vin"
+MPQ8637AGLE-C784-Z                      ,21,,,,PowerCheck,,,,,
+MPQ8637BGLE-C785-Z                      ,21,,,,PowerCheck,,,,,
+NTJD4001NT1G                            ,6,"1,2,3,4,5,6",,,LibraryTest,,,,,Dual MOSFET
+NTTFS4C06NTAG                           ,5,"G,D,S1,S2,S3",,,LibraryTest,,,,,FET
+PCA9617ADP                              ,8,"2,3,,5,6,7",,,LibraryTest,,,,,Level Translating Fm+ I2C-bus Repeater
+PCA9617ADPJ                             ,8,,,,LibraryTest,,,,,
+PDS1040-13                              ,3,"A1,A2,C",,,DiodeTest,,,,,
+PI3B3253QEX                             ,16,,,,LibraryTest,,,,,"3.3V, Dual 4:1 Mux/DeMux NanoSwitch; IO logic-No interface"
+PI3CH480QEX                             ,16,,,,LibraryTest,,,,,
+PSMN4R4-30MLC                           ,5,"G,D,S1,S2,S3",,,DiodeTest,LibraryTest,,,,MOSFET
+R7FA2E1A92DNB#UA0                       ,65,"8,39,32,33,25",,,Program MCU,Boundary scan,Testjet,,,"8;GND ,39: VCC ,32: SWCLK, 33: SWDIO, 25:Reset"
+RAA229325R2TGNP#HA0                     ,48,,,,Flash Programming,Test Library,,,,VR
+RC19020AGN6#KD0                         ,80,,,,TestJet,Test Library,,,,
+RC21008B                                ,40,,,,TestJet,Test Library,,,,
+SAMTEC-ASP-137098-05                    ,20,,,,Top Probe,,,,,
+SAMTEC-ASP-195607-01                    ,2,,,,Top Probe,,,,,
+SAMTEC-TSM-104-01-L-SV-P-TR             ,4,,,,Top Probe,,,,,
+SAMTEC-TSM-104-01-T-DV-P-TR             ,8,,,,Top Probe,,,,,
+Si2307CDS-T1-GE3                        ,3,"G,D,S",,,LibraryTest,,,,,https://www.vishay.com/docs/68768/si2307cds.pdf
+SiC32311ECD-T5E3                        ,33,,,,PowerCheck,,,,,"18 V, 60 A, 0.6 m? RDS(on) Hot-Swap eFuse Switch"
+SMCJ13A-13-F                            ,2,"A,C",,,DiodeTest,,,,,
+SMF4L12A                                ,2,"A,C",,,DiodeTest,,,,,Zenner Diod 12V
+SS10P4-M3/86A                           ,3,"A1,A2,C",,,DiodeTest,,,,,Dual DIODE
+Tact-SW                                 ,2,,,,SwitchProbe,,,,,
+TCAL6408RSVR                            ,16,"6,14,15,12,13",,,LibraryTest,,,,,"6:GND, 14,15: VCC, 12: SCL, 13: SDA"
+TE-2407532-5                            ,107,,,,SwitchProbe,,,,,
+TE-2407781-8                            ,76,,,,SwitchProbe,,,,,
+TPS2553DBVR-1                           ,6,,,,PowerCheck,,,,,
+TPS259814LRPWR                          ,10,,,,PowerCheck,,,,,
+TPS38B752933DSKR                        ,11,,,,PowerCheck,,,,,Power Monitoring
+TPS54J060RPGR                           ,14,"3, 2,11",,,PowerCheck,,,,,"3: Vin,  2-11: Vout"
+TPS74801DRCR                            ,10,,,,PowerCheck,,,,,
+TUSB212IRWBR                            ,12,,,,LibraryTest,,,,,
+USX2064T/M2                             ,36,,,,TestJet,Test Library,,,,
